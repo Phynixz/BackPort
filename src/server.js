@@ -28,11 +28,7 @@ const PORT = process.env.PORT || 5001;
 //   //Perform Operation
 //   next();
 // }
-app.use(
-  cors({
-    origin: "http://localhost:5174",
-  }),
-);
+app.use(cors());
 
 app.use(express.json());
 
